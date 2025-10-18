@@ -1,0 +1,13 @@
+{
+  "name": "srike-peer-server",
+  "version": "1.0.0",
+  "description": "SRIKE PeerJS relay with TURN/STUN support",
+  "main": "peer_server.js",
+  "scripts": {
+    "start": "node peer_server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "peer": "^1.0.0"
+  }
+}
